@@ -32,6 +32,7 @@ SPIE2021にはImage- Guided Procedures, Robotic Interventions, and Modelingの�
 > - In this work, the authors present a framework for generating a 3D volumetric visualization of the atrial septum from 2D ultrasound planes. Is the 2D ultrasound tracked? This is not mentioned. If not, how are the locations of the 2D frames in the 3D volume determined? The authors indicate the goal of this work is real-time display but no specific timing information is provided. The work is preliminary, but potentially promising. It may be best suited as a poster presentation. 
 
 
+<img src="https://user-images.githubusercontent.com/73802219/108639299-27d51a00-74d7-11eb-8314-aa3cff97ddbf.png" width=50%>
 
 - SPIEにはソフトウェアまで含めたシステム提案の話が少ない印象
 	1. やってみましたというアカデミック系の学会であることが理由か?<br>
