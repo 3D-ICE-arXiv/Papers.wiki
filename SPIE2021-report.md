@@ -45,7 +45,7 @@ SPIE2021にはImage- Guided Procedures, Robotic Interventions, and Modelingの�
 * https://github.com/3D-ICE-arXiv/Papers/issues/192
 * https://github.com/3D-ICE-arXiv/Papers/issues/193
 https://github.com/3D-ICE-arXiv/Papers/issues/198
-
+https://github.com/3D-ICE-arXiv/Papers/issues/199
 	2. 他のセッションも見てみる
 - 選択肢はいくつかある 
 	1. SPIEやMICCAIに出す 
