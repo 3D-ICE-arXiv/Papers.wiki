@@ -44,9 +44,9 @@ SPIE2021にはImage- Guided Procedures, Robotic Interventions, and Modelingの�
 * https://github.com/3D-ICE-arXiv/Papers/issues/188
 * https://github.com/3D-ICE-arXiv/Papers/issues/192
 * https://github.com/3D-ICE-arXiv/Papers/issues/193
-https://github.com/3D-ICE-arXiv/Papers/issues/198
-https://github.com/3D-ICE-arXiv/Papers/issues/199
-	2. 他のセッションも見てみる
+* https://github.com/3D-ICE-arXiv/Papers/issues/198
+* https://github.com/3D-ICE-arXiv/Papers/issues/199
+
 - 選択肢はいくつかある 
 	1. SPIEやMICCAIに出す 
 	2. [IUS2021](https://2021.ieee-ius.org/)のようなソフトウェアまで考慮に入れた学会に出す
@@ -65,12 +65,10 @@ https://github.com/3D-ICE-arXiv/Papers/issues/199
 脳幹のSegmentation
 https://github.com/3D-ICE-arXiv/Papers/issues/195
 
-### VASCULAR AND PULMONARY IMAGING
-下肢の病変特定技術
-https://github.com/3D-ICE-arXiv/Papers/issues/194
-
 ### INNOVATIONS IN IMAGE PROCESSING
 https://github.com/3D-ICE-arXiv/Papers/issues/196
 
 ### NOVEL IMAGING METHODS
 https://github.com/3D-ICE-arXiv/Papers/issues/197
+下肢の病変特定技術
+https://github.com/3D-ICE-arXiv/Papers/issues/194
